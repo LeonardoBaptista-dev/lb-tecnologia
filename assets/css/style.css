@@ -661,7 +661,7 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 
 /* ================= LB Tecnologia: componentes da empresa ================= */
 
-.mark__name--always { display: inline; font-size: 1.1rem; letter-spacing: -0.02em; }
+.mark__name--always { display: inline; font-size: 1.3rem; font-weight: 700; letter-spacing: -0.03em; }
 .mark__name--always span { color: var(--accent); }
 
 .hero--co { align-items: center; padding-top: clamp(1.5rem, 4vw, 3rem); }
@@ -888,3 +888,22 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 .client__cols .stack { margin-top: 0.75rem; }
 
 @media (min-width: 62rem) { .projects--four { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 4rem; } }
+
+/* Portfólio focado em sistemas */
+.client--first { margin-top: clamp(2rem, 5vw, 3.5rem); }
+.client + .client { margin-top: 1.5rem; }
+.client__stack { margin-top: 1.5rem; }
+.pf-sub { margin-top: clamp(3rem, 7vw, 4.5rem); }
+.systems { display: grid; gap: 0 2.5rem; margin-top: 0.5rem; }
+@media (min-width: 48rem) { .systems { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.systems li { display: flex; flex-direction: column; gap: 0.5rem; padding-block: 1.5rem 1.75rem; border-top: 1px solid var(--line); }
+.systems h4 { font: 650 1.4rem/1.2 var(--sans); letter-spacing: -0.02em; }
+.systems p:not(.stack):not(.project__kind) { font-size: 1rem; }
+.systems .stack { margin-top: auto; padding-top: 0.4rem; }
+.site-row { display: grid; gap: 1.25rem 2.5rem; align-items: center; margin-top: clamp(2.5rem, 6vw, 4rem); }
+@media (min-width: 48rem) { .site-row { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); } }
+.site-row .case__shot { margin-bottom: 0; }
+.site-row .h3 { margin-top: 0.4rem; font-size: 1.5rem; }
+.site-row p:not(.project__kind) { margin-top: 0.5rem; font-size: 1rem; max-width: 34rem; }
+
+h4 { margin: 0; }

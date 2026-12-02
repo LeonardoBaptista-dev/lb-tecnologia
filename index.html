@@ -62,7 +62,6 @@
   <header class="bar">
     <div class="bar__inner wrap">
       <a class="mark" href="#top" aria-label="LB Tecnologia, início" data-i18n-attr="aria-label:homeLabel">
-        <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><use href="#monogram"/></svg>
         <span class="mark__name mark__name--always">LB <span>Tecnologia</span></span>
       </a>
 
@@ -254,38 +253,27 @@
       <div class="wrap">
         <div class="split split--head">
           <h2 id="pf-h" class="h2" data-i18n="pfTitle">Portfólio</h2>
-          <p class="section__intro" data-i18n="pfIntro">Trabalhos entregues para clientes. Os que estão no ar têm link; os sistemas internos aparecem descritos, sem expor dados de quem confiou o projeto.</p>
+          <p class="section__intro" data-i18n="pfIntro">Sistemas que desenvolvemos e mantemos em produção, do levantamento ao deploy. Os dados de quem confiou o projeto ficam protegidos.</p>
         </div>
 
-        <ul class="cases">
-          <li class="case">
-            <a class="case__shot" href="https://leonardobaptista-dev.github.io/apn-surf-site/" target="_blank" rel="noopener">
-              <img src="assets/img/apnsurf.webp" width="960" height="600" loading="lazy" alt="Site da APN Aulas de Surf, com foto de surfista na onda" data-i18n-attr="alt:apnAlt">
-            </a>
-            <p class="project__kind" data-i18n="apnKind">Site para escola de surf</p>
-            <h3>APN Aulas de Surf</h3>
-            <p data-i18n="apnDesc">Site da escola no Pico de Matinhos, com a metodologia, o surf camp, a galeria e o caminho direto para agendar aula.</p>
-            <a class="case__link" href="https://leonardobaptista-dev.github.io/apn-surf-site/" target="_blank" rel="noopener"><span data-i18n="visit">Ver site</span><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><use href="#i-out"/></svg></a>
-          </li>
-          <li class="case">
-            <a class="case__shot" href="https://cantodaracua.com.br/" target="_blank" rel="noopener">
-              <img src="assets/img/cantodaaracua.webp" width="960" height="600" loading="lazy" alt="Site da pousada Canto da Aracuã, com foto aérea da Praia do Rosa" data-i18n-attr="alt:caAlt">
-            </a>
-            <p class="project__kind" data-i18n="caKind">Site para pousada</p>
-            <h3>Canto da Aracuã</h3>
-            <p data-i18n="caDesc">Site da pousada na Praia do Rosa, SC, no domínio próprio: cabanas, o que fazer na região, área de hóspedes e reservas.</p>
-            <a class="case__link" href="https://cantodaracua.com.br/" target="_blank" rel="noopener"><span data-i18n="visit">Ver site</span><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><use href="#i-out"/></svg></a>
-          </li>
-          <li class="case">
-            <a class="case__shot" href="https://leonardobaptista-dev.github.io/site_marau/" target="_blank" rel="noopener">
-              <img src="assets/img/marau.webp" width="960" height="600" loading="lazy" alt="Site Península de Maraú, com foto aérea da costa baiana" data-i18n-attr="alt:mrAlt">
-            </a>
-            <p class="project__kind" data-i18n="mrKind">Site de turismo</p>
-            <h3>Península de Maraú</h3>
-            <p data-i18n="mrDesc">Guia do destino na Bahia, com pontos turísticos, culinária típica e contato.</p>
-            <a class="case__link" href="https://leonardobaptista-dev.github.io/site_marau/" target="_blank" rel="noopener"><span data-i18n="visit">Ver site</span><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><use href="#i-out"/></svg></a>
-          </li>
-        </ul>
+        <article class="client client--first" aria-labelledby="bf-h">
+          <div class="client__head">
+            <p class="feature__tag" data-i18n="bfTag">Cliente: Beija Flor Filmes, produtora audiovisual</p>
+            <h3 id="bf-h" class="spotlight__title" data-i18n="bfTitle">Gestão de produções do orçamento ao fechamento</h3>
+            <p data-i18n="bfDesc">Sistema sob medida para a produtora controlar cada filme em um só lugar. Entregue em rodadas com o cliente, cada uma conferida em produção.</p>
+          </div>
+          <div class="client__cols">
+            <div>
+              <h4 data-i18n="bf1t">Orçamento e contratos</h4>
+              <p data-i18n="bf1d">Orçamento por item, contratos de elenco, equipe e locação com diárias e termos aditivos, assinatura eletrônica e solicitações de nota fiscal.</p>
+            </div>
+            <div>
+              <h4 data-i18n="bf2t">Financeiro de produção</h4>
+              <p data-i18n="bf2d">Pagamentos com documentos anexos, RPA com impostos retidos e guias (DARF e DAM), caixinha da filmagem e conciliação do extrato bancário importado em OFX ou PDF.</p>
+            </div>
+          </div>
+          <p class="stack client__stack">Next.js, TypeScript, FastAPI, PostgreSQL, Docker</p>
+        </article>
 
         <article class="client" aria-labelledby="pl-h">
           <div class="client__head">
@@ -307,6 +295,29 @@
           </div>
         </article>
 
+        <h3 class="h3 pf-sub" data-i18n="pfOwn">Plataformas próprias, da ideia à produção</h3>
+        <ul class="systems">
+          <li>
+            <p class="project__kind" data-i18n="syCpK">IoT e IA</p>
+            <h4>CertPhyto</h4>
+            <p data-i18n="syCpD">Leituras de sensores em tempo real pela nuvem Tuya, alertas de variação, laudo técnico redigido pelo Google Gemini e certificado com QR code que qualquer comprador verifica. Multiempresa, em produção.</p>
+            <p class="stack">FastAPI, Next.js, PostgreSQL, Tuya IoT, Gemini</p>
+            <a class="case__link" href="https://www.certphyto.com" target="_blank" rel="noopener"><span>certphyto.com</span><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </li>
+          <li>
+            <p class="project__kind" data-i18n="syIarK">Rede social e app</p>
+            <h4>IAmRunner</h4>
+            <p data-i18n="syIarD">Corrida gravada por GPS ao vivo no app e na web, detecção de quem cruzou o seu percurso com controle de privacidade, mapas, desafios, selos e ranking, e um marketplace para fotógrafos venderem as fotos das provas.</p>
+            <p class="stack">Flask, PostgreSQL, Expo, React Native, MapLibre</p>
+          </li>
+          <li>
+            <p class="project__kind" data-i18n="syIasK">Rede social e app</p>
+            <h4>IAmSurfer</h4>
+            <p data-i18n="syIasD">Rede social para surfistas com feed, stories, reels, mensagens diretas e notificações push. Uma única API atende o site e o app nativo para iOS e Android.</p>
+            <p class="stack">Flask, PostgreSQL, Expo, React Native, TypeScript</p>
+          </li>
+        </ul>
+
         <article class="spotlight" aria-labelledby="sl-h">
           <div>
             <p class="feature__tag" data-i18n="slTag">Experiência em IA para vendas, desde 2024</p>
@@ -322,15 +333,19 @@
           </ul>
         </article>
 
+        <div class="site-row">
+          <a class="case__shot" href="https://cantodaracua.com.br/" target="_blank" rel="noopener">
+            <img src="assets/img/cantodaaracua.webp" width="960" height="600" loading="lazy" alt="Site da pousada Canto da Aracuã, com foto aérea da Praia do Rosa" data-i18n-attr="alt:caAlt">
+          </a>
+          <div>
+            <p class="project__kind" data-i18n="caKind">Também fazemos sites</p>
+            <h3 class="h3">Canto da Aracuã</h3>
+            <p data-i18n="caDesc">Site da pousada na Praia do Rosa, SC, no domínio próprio: cabanas, o que fazer na região, área de hóspedes e reservas.</p>
+            <a class="case__link" href="https://cantodaracua.com.br/" target="_blank" rel="noopener"><span data-i18n="visit">Ver site</span><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </div>
+
         <dl class="others__list others__list--pf">
-          <div>
-            <dt data-i18n="o1t">Gestão audiovisual</dt>
-            <dd><span data-i18n="o1d">Sistema sob encomenda para uma produtora de filmes organizar as produções.</span> <span class="stack">Python, TypeScript, Docker</span></dd>
-          </div>
-          <div>
-            <dt data-i18n="o2t">Questionário interativo</dt>
-            <dd><span data-i18n="o2d">Questionário para palestra de aromaterapia que indica o blend de cada participante na hora.</span> <span class="stack">HTML, CSS, JavaScript</span></dd>
-          </div>
           <div>
             <dt data-i18n="o3t">Automação para advocacia</dt>
             <dd><span data-i18n="o3d">Robô que consulta processos pelo número da OAB e envia a planilha pronta por e-mail.</span> <a href="https://github.com/LeonardoBaptista-dev/bot_adv" target="_blank" rel="noopener" data-i18n="code">Código</a> <span class="stack">Python, Selenium</span></dd>
