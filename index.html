@@ -108,7 +108,7 @@
       </div>
 
       <aside class="shelf" aria-labelledby="shelf-h">
-        <p id="shelf-h" class="shelf__title" data-i18n="shelfTitle">Produtos da casa</p>
+        <p id="shelf-h" class="shelf__title" data-i18n="shelfTitle">Plataformas que desenvolvemos</p>
         <ul class="shelf__list">
           <li>
             <a href="#certphyto">
@@ -118,17 +118,24 @@
             </a>
           </li>
           <li>
+            <a href="#beija">
+              <span class="shelf__name">Beija Flor Filmes</span>
+              <span class="shelf__what" data-i18n="shBf">Gestão de produções audiovisuais</span>
+              <span class="chip chip--live" data-i18n="live">No ar</span>
+            </a>
+          </li>
+          <li>
+            <a href="#plante">
+              <span class="shelf__name">Plantê</span>
+              <span class="shelf__what" data-i18n="shPl">Escola online e gestão corporativa</span>
+              <span class="chip" data-i18n="chipClient">Cliente</span>
+            </a>
+          </li>
+          <li>
             <a href="#gestaoleve">
               <span class="shelf__name">GestãoLeve</span>
               <span class="shelf__what" data-i18n="shGl">ERP para pequenas empresas</span>
               <span class="chip">SaaS</span>
-            </a>
-          </li>
-          <li>
-            <a href="#cashfy">
-              <span class="shelf__name">Cashfy</span>
-              <span class="shelf__what" data-i18n="shCf">Inteligência comercial para representantes</span>
-              <span class="chip">Web</span>
             </a>
           </li>
           <li>
@@ -177,18 +184,12 @@
           </figure>
         </article>
 
-        <ul class="projects projects--four">
+        <ul class="projects">
           <li class="project" id="gestaoleve">
             <p class="project__kind" data-i18n="glKind">SaaS de gestão</p>
             <h3>GestãoLeve</h3>
             <p data-i18n="glDesc">ERP em nuvem para micro e pequenas empresas, do orçamento à nota fiscal. O cliente aprova o orçamento por link, a venda vira ordem de serviço e a nota sai em segundo plano. O sistema se molda ao segmento: oficina, distribuidora, paisagismo, prestador de serviços.</p>
             <p class="stack">Python, TypeScript, PostgreSQL, Docker</p>
-          </li>
-          <li class="project" id="cashfy">
-            <p class="project__kind" data-i18n="cfKind">Inteligência comercial</p>
-            <h3>Cashfy</h3>
-            <p data-i18n="cfDesc">Plataforma para representantes comerciais e distribuidores: cotação e comparação de preço e prazo, contratos e auditoria contínua de pedidos e comissões, para nenhuma comissão se perder no caminho.</p>
-            <p class="stack">Next.js, FastAPI, PostgreSQL, Docker</p>
           </li>
           <li class="project" id="iamrunner">
             <p class="project__kind" data-i18n="iarKind">Rede social e app de corrida</p>
@@ -256,11 +257,11 @@
           <p class="section__intro" data-i18n="pfIntro">Sistemas que desenvolvemos e mantemos em produção, do levantamento ao deploy. Os dados de quem confiou o projeto ficam protegidos.</p>
         </div>
 
-        <article class="client client--first" aria-labelledby="bf-h">
+        <article class="client client--first" id="beija" aria-labelledby="bf-h">
           <div class="client__head">
             <p class="feature__tag" data-i18n="bfTag">Cliente: Beija Flor Filmes, produtora audiovisual</p>
             <h3 id="bf-h" class="spotlight__title" data-i18n="bfTitle">Gestão de produções do orçamento ao fechamento</h3>
-            <p data-i18n="bfDesc">Sistema sob medida para a produtora controlar cada filme em um só lugar. Entregue em rodadas com o cliente, cada uma conferida em produção.</p>
+            <p data-i18n="bfDesc">Sistema sob medida para a produtora controlar cada filme em um só lugar. Em produção, evoluindo em rodadas com o cliente, cada uma conferida no ar.</p>
           </div>
           <div class="client__cols">
             <div>
@@ -275,7 +276,7 @@
           <p class="stack client__stack">Next.js, TypeScript, FastAPI, PostgreSQL, Docker</p>
         </article>
 
-        <article class="client" aria-labelledby="pl-h">
+        <article class="client" id="plante" aria-labelledby="pl-h">
           <div class="client__head">
             <p class="feature__tag" data-i18n="plTag">Cliente: Plantê, práticas naturais e qualidade de vida</p>
             <h3 id="pl-h" class="spotlight__title" data-i18n="plTitle">Duas plataformas para um mesmo negócio</h3>

@@ -907,3 +907,5 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 .site-row p:not(.project__kind) { margin-top: 0.5rem; font-size: 1rem; max-width: 34rem; }
 
 h4 { margin: 0; }
+
+.client { scroll-margin-top: 5.75rem; }
