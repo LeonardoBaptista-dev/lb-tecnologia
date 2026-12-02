@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LB Tecnologia | Desenvolvimento de softwares, aplicativos e sistemas</title>
+  <meta name="description" content="LB Tecnologia, desenvolvimento de softwares, aplicativos e sistemas em Curitiba. Produtos próprios e sistemas sob medida com inteligência artificial: plataformas web, automação, IoT, apps e sites.">
+  <link rel="canonical" href="https://leonardobaptista-dev.github.io/lb-tecnologia/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://leonardobaptista-dev.github.io/lb-tecnologia/">
+  <meta property="og:title" content="LB Tecnologia | Desenvolvimento de softwares, aplicativos e sistemas">
+  <meta property="og:description" content="Desenvolvimento de softwares, aplicativos e sistemas com IA. Curitiba, PR.">
+  <meta property="og:image" content="https://leonardobaptista-dev.github.io/lb-tecnologia/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="LB Tecnologia, desenvolvimento de softwares, aplicativos e sistemas">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#0f1f1b">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+      d.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+      if (l === 'en') { d.setAttribute('lang', 'en'); d.classList.add('is-en'); }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "LB Tecnologia",
+    "url": "https://leonardobaptista-dev.github.io/lb-tecnologia/",
+    "logo": "https://leonardobaptista-dev.github.io/lb-tecnologia/assets/img/apple-touch-icon.png",
+    "email": "mailto:leonardobaptista.dev@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Curitiba", "addressRegion": "PR", "addressCountry": "BR" },
+    "founder": {
+      "@type": "Person",
+      "name": "Leonardo Baptista",
+      "url": "https://leonardobaptista-dev.github.io/website/",
+      "sameAs": ["https://github.com/LeonardoBaptista-dev", "https://www.linkedin.com/in/leonardo-baptista-244653249/"]
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Pular para o conteúdo</a>
+
+  <header class="bar">
+    <div class="bar__inner wrap">
+      <a class="mark" href="#top" aria-label="LB Tecnologia, início" data-i18n-attr="aria-label:homeLabel">
+        <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><use href="#monogram"/></svg>
+        <span class="mark__name mark__name--always">LB <span>Tecnologia</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Seções" data-i18n-attr="aria-label:navLabel">
+        <ul>
+          <li><a href="#produtos" data-i18n="navProducts">Produtos</a></li>
+          <li><a href="#servicos" data-i18n="navServices">Serviços</a></li>
+          <li><a href="#portfolio" data-i18n="navWork">Portfólio</a></li>
+          <li><a href="#metodo" data-i18n="navMethod">Como trabalho</a></li>
+          <li><a href="#contato" data-i18n="navContact">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="bar__tools">
+        <button class="tool tool--lang" type="button" id="langBtn" lang="en" aria-label="Read in English" data-i18n-attr="aria-label:langLabel;lang:langAttr">
+          <span data-i18n="langShort">EN</span>
+        </button>
+        <button class="tool" type="button" id="themeBtn" aria-label="Usar tema claro">
+          <svg class="i-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="tool tool--menu" type="button" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Topo -->
+    <section class="hero hero--co wrap" id="top" aria-labelledby="hero-h">
+      <div class="hero__text">
+        <p class="hero__badge"><span data-i18n="badge">Desenvolvimento de softwares, aplicativos e sistemas</span></p>
+        <h1 id="hero-h" class="hero__name hero__name--co" data-i18n="heroTitle">Do problema <span>ao produto no&nbsp;ar.</span></h1>
+        <p class="hero__pitch" data-i18n="pitch">A LB Tecnologia cria produtos próprios e desenvolve sistemas sob medida com inteligência artificial, para empresas que querem tecnologia ligada ao resultado do negócio.</p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#contato" data-i18n="ctaTalk">Falar sobre um projeto</a>
+          <a class="btn btn--line" href="#produtos" data-i18n="ctaProducts">Ver produtos</a>
+        </div>
+        <p class="founder-link">
+          <span data-i18n="foundedBy">Fundada por</span>
+          <a href="https://leonardobaptista-dev.github.io/website/" target="_blank" rel="noopener">Leonardo Baptista<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </p>
+      </div>
+
+      <aside class="shelf" aria-labelledby="shelf-h">
+        <p id="shelf-h" class="shelf__title" data-i18n="shelfTitle">Produtos da casa</p>
+        <ul class="shelf__list">
+          <li>
+            <a href="#certphyto">
+              <span class="shelf__name">CertPhyto</span>
+              <span class="shelf__what" data-i18n="shCp">IoT e IA para certificar armazenagem</span>
+              <span class="chip chip--live" data-i18n="live">No ar</span>
+            </a>
+          </li>
+          <li>
+            <a href="#gestaoleve">
+              <span class="shelf__name">GestãoLeve</span>
+              <span class="shelf__what" data-i18n="shGl">ERP para pequenas empresas</span>
+              <span class="chip">SaaS</span>
+            </a>
+          </li>
+          <li>
+            <a href="#cashfy">
+              <span class="shelf__name">Cashfy</span>
+              <span class="shelf__what" data-i18n="shCf">Inteligência comercial para representantes</span>
+              <span class="chip">Web</span>
+            </a>
+          </li>
+          <li>
+            <a href="#iamrunner">
+              <span class="shelf__name">IAmRunner</span>
+              <span class="shelf__what" data-i18n="shIar">Rede social de corrida, web e app</span>
+              <span class="chip">Mobile</span>
+            </a>
+          </li>
+          <li>
+            <a href="#iamsurfer">
+              <span class="shelf__name">IAmSurfer</span>
+              <span class="shelf__what" data-i18n="shIas">Rede social de surf, web e app</span>
+              <span class="chip">Mobile</span>
+            </a>
+          </li>
+        </ul>
+        <p class="shelf__foot" data-i18n="shelfFoot">Desde 2021 entregando software para clientes.</p>
+      </aside>
+    </section>
+
+    <!-- Produtos -->
+    <section class="section" id="produtos" aria-labelledby="prod-h">
+      <div class="wrap">
+        <div class="split split--head">
+          <h2 id="prod-h" class="h2" data-i18n="prodTitle">Produtos próprios</h2>
+          <p class="section__intro" data-i18n="prodIntro">Criar e manter produtos próprios é o que garante qualidade no que entregamos para clientes: cada decisão aqui já foi testada em produção.</p>
+        </div>
+
+        <article class="feature feature--shot" id="certphyto" aria-labelledby="cp-h">
+          <div class="feature__main">
+            <p class="feature__tag" data-i18n="cpTag">Em produção</p>
+            <h3 id="cp-h" class="feature__name">CertPhyto</h3>
+            <p class="feature__desc" data-i18n="cpDesc">Monitoramento IoT e certificação do armazenamento de plantas medicinais. Sensores acompanham temperatura e umidade 24 horas por dia, a IA redige o laudo técnico e o produtor recebe um certificado verificável por QR code para negociar com compradores exigentes.</p>
+            <div class="feature__actions">
+              <a class="btn btn--solid" href="https://www.certphyto.com" target="_blank" rel="noopener" data-i18n="cpLink">Abrir certphyto.com</a>
+            </div>
+            <dl class="facts facts--row">
+              <div><dt data-i18n="cpF1t">Origem</dt><dd data-i18n="cpF1d">TCC no IFPR, nota 9,5</dd></div>
+              <div><dt data-i18n="cpF2t">Inovação</dt><dd data-i18n="cpF2d">IFTech 2025 e 2026</dd></div>
+              <div><dt>Stack</dt><dd>FastAPI, Next.js, PostgreSQL, Tuya IoT, Google Gemini</dd></div>
+            </dl>
+          </div>
+          <figure class="shot">
+            <img src="assets/img/certphyto.webp" width="960" height="600" loading="lazy" alt="Página inicial do CertPhyto, com painel de temperatura e umidade de um lote em secagem" data-i18n-attr="alt:cpAlt">
+          </figure>
+        </article>
+
+        <ul class="projects projects--four">
+          <li class="project" id="gestaoleve">
+            <p class="project__kind" data-i18n="glKind">SaaS de gestão</p>
+            <h3>GestãoLeve</h3>
+            <p data-i18n="glDesc">ERP em nuvem para micro e pequenas empresas, do orçamento à nota fiscal. O cliente aprova o orçamento por link, a venda vira ordem de serviço e a nota sai em segundo plano. O sistema se molda ao segmento: oficina, distribuidora, paisagismo, prestador de serviços.</p>
+            <p class="stack">Python, TypeScript, PostgreSQL, Docker</p>
+          </li>
+          <li class="project" id="cashfy">
+            <p class="project__kind" data-i18n="cfKind">Inteligência comercial</p>
+            <h3>Cashfy</h3>
+            <p data-i18n="cfDesc">Plataforma para representantes comerciais e distribuidores: cotação e comparação de preço e prazo, contratos e auditoria contínua de pedidos e comissões, para nenhuma comissão se perder no caminho.</p>
+            <p class="stack">Next.js, FastAPI, PostgreSQL, Docker</p>
+          </li>
+          <li class="project" id="iamrunner">
+            <p class="project__kind" data-i18n="iarKind">Rede social e app de corrida</p>
+            <h3>IAmRunner</h3>
+            <p data-i18n="iarDesc">Rede social para corredores, na web e em app para iOS e Android. Grava a corrida por GPS ao vivo, mostra com quem você cruzou no percurso, tem desafios, selos e ranking, eventos e grupos de corrida, e um espaço para fotógrafos venderem as fotos das provas.</p>
+            <p class="stack">Flask, PostgreSQL, Expo, React Native, MapLibre</p>
+          </li>
+          <li class="project" id="iamsurfer">
+            <p class="project__kind" data-i18n="iasKind">Rede social e app</p>
+            <h3>IAmSurfer</h3>
+            <p data-i18n="iasDesc">Rede social para surfistas, na web e em app nativo para iOS e Android: feed, perfis, seguidores e mensagens diretas, com uma API única servindo as duas frentes.</p>
+            <p class="stack">Flask, PostgreSQL, Expo, React Native, TypeScript</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section class="section" id="servicos" aria-labelledby="srv-h">
+      <div class="wrap">
+        <div class="split split--head">
+          <h2 id="srv-h" class="h2" data-i18n="srvTitle">O que fazemos para você</h2>
+          <p class="section__intro" data-i18n="srvIntro">O mesmo padrão dos produtos próprios, aplicado ao seu negócio. Do levantamento ao deploy, com uma pessoa responsável do começo ao fim.</p>
+        </div>
+        <ul class="services">
+          <li>
+            <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><use href="#i-web"/></svg>
+            <h3 data-i18n="s1t">Sistemas web e SaaS</h3>
+            <p data-i18n="s1d">Plataformas sob medida, painéis administrativos e produtos multi-empresa, com login seguro e controle de acesso por perfil.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><use href="#i-ai"/></svg>
+            <h3 data-i18n="s2t">Inteligência artificial aplicada</h3>
+            <p data-i18n="s2d">Assistentes e agentes com LLMs, relatórios e laudos gerados por IA, atendimento e prospecção automatizados no WhatsApp.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><use href="#i-flow"/></svg>
+            <h3 data-i18n="s3t">Automação e integrações</h3>
+            <p data-i18n="s3d">Rotinas em Python que tiram trabalho manual da equipe e conectam sistemas: Google Drive, SharePoint, Power BI e APIs.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><use href="#i-iot"/></svg>
+            <h3 data-i18n="s4t">IoT e dados</h3>
+            <p data-i18n="s4d">Sensores ligados à nuvem, dashboards, alertas em tempo real e análise de dados com machine learning.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><use href="#i-phone"/></svg>
+            <h3 data-i18n="s5t">Apps mobile</h3>
+            <p data-i18n="s5d">Aplicativos para iOS e Android com React Native, usando a mesma API do sistema web.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><use href="#i-site"/></svg>
+            <h3 data-i18n="s6t">Sites e presença digital</h3>
+            <p data-i18n="s6d">Sites rápidos, bonitos no celular e fáceis de achar no Google, em português e inglês quando precisa.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Portfólio -->
+    <section class="section" id="portfolio" aria-labelledby="pf-h">
+      <div class="wrap">
+        <div class="split split--head">
+          <h2 id="pf-h" class="h2" data-i18n="pfTitle">Portfólio</h2>
+          <p class="section__intro" data-i18n="pfIntro">Trabalhos entregues para clientes. Os que estão no ar têm link; os sistemas internos aparecem descritos, sem expor dados de quem confiou o projeto.</p>
+        </div>
+
+        <ul class="cases">
+          <li class="case">
+            <a class="case__shot" href="https://leonardobaptista-dev.github.io/apn-surf-site/" target="_blank" rel="noopener">
+              <img src="assets/img/apnsurf.webp" width="960" height="600" loading="lazy" alt="Site da APN Aulas de Surf, com foto de surfista na onda" data-i18n-attr="alt:apnAlt">
+            </a>
+            <p class="project__kind" data-i18n="apnKind">Site para escola de surf</p>
+            <h3>APN Aulas de Surf</h3>
+            <p data-i18n="apnDesc">Site da escola no Pico de Matinhos, com a metodologia, o surf camp, a galeria e o caminho direto para agendar aula.</p>
+            <a class="case__link" href="https://leonardobaptista-dev.github.io/apn-surf-site/" target="_blank" rel="noopener"><span data-i18n="visit">Ver site</span><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </li>
+          <li class="case">
+            <a class="case__shot" href="https://cantodaracua.com.br/" target="_blank" rel="noopener">
+              <img src="assets/img/cantodaaracua.webp" width="960" height="600" loading="lazy" alt="Site da pousada Canto da Aracuã, com foto aérea da Praia do Rosa" data-i18n-attr="alt:caAlt">
+            </a>
+            <p class="project__kind" data-i18n="caKind">Site para pousada</p>
+            <h3>Canto da Aracuã</h3>
+            <p data-i18n="caDesc">Site da pousada na Praia do Rosa, SC, no domínio próprio: cabanas, o que fazer na região, área de hóspedes e reservas.</p>
+            <a class="case__link" href="https://cantodaracua.com.br/" target="_blank" rel="noopener"><span data-i18n="visit">Ver site</span><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </li>
+          <li class="case">
+            <a class="case__shot" href="https://leonardobaptista-dev.github.io/site_marau/" target="_blank" rel="noopener">
+              <img src="assets/img/marau.webp" width="960" height="600" loading="lazy" alt="Site Península de Maraú, com foto aérea da costa baiana" data-i18n-attr="alt:mrAlt">
+            </a>
+            <p class="project__kind" data-i18n="mrKind">Site de turismo</p>
+            <h3>Península de Maraú</h3>
+            <p data-i18n="mrDesc">Guia do destino na Bahia, com pontos turísticos, culinária típica e contato.</p>
+            <a class="case__link" href="https://leonardobaptista-dev.github.io/site_marau/" target="_blank" rel="noopener"><span data-i18n="visit">Ver site</span><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </li>
+        </ul>
+
+        <article class="client" aria-labelledby="pl-h">
+          <div class="client__head">
+            <p class="feature__tag" data-i18n="plTag">Cliente: Plantê, práticas naturais e qualidade de vida</p>
+            <h3 id="pl-h" class="spotlight__title" data-i18n="plTitle">Duas plataformas para um mesmo negócio</h3>
+            <p data-i18n="plDesc">Da escola online ao atendimento em empresas, o cliente opera o negócio inteiro em sistemas feitos sob medida, publicados e mantidos por nós.</p>
+          </div>
+          <div class="client__cols">
+            <div>
+              <h4 data-i18n="pl1t">Escola online</h4>
+              <p data-i18n="pl1d">Plataforma de cursos com área do aluno, loja de e-books e produtos, pagamento pelo Mercado Pago, captura de leads e painel administrativo com métricas reais de vendas e alunos.</p>
+              <p class="stack">Next.js, FastAPI, PostgreSQL, Docker</p>
+            </div>
+            <div>
+              <h4 data-i18n="pl2t">Plantê Corporativa</h4>
+              <p data-i18n="pl2d">Gestão de atendimentos de qualidade de vida em empresas: agenda, portais para administrador, terapeuta, colaborador e gestor, avaliação anônima por QR code e relatórios de melhora em dor, estresse e sono que ajudam a renovar contratos. Assistente de IA no suporte e privacidade pensada para a LGPD.</p>
+              <p class="stack">Flask, PostgreSQL, Google Gemini, Docker</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="spotlight" aria-labelledby="sl-h">
+          <div>
+            <p class="feature__tag" data-i18n="slTag">Experiência em IA para vendas, desde 2024</p>
+            <h3 id="sl-h" class="spotlight__title" data-i18n="slTitle">Plataformas de inteligência comercial com IA</h3>
+            <p data-i18n="slDesc">Desenvolvimento contínuo para um hub de soluções em vendas: projetos sob sigilo, descritos aqui só por categoria.</p>
+          </div>
+          <ul class="ticks" data-i18n="slList">
+            <li>Assistente de coaching comercial com IA, em versão web e mobile.</li>
+            <li>Assessment multi-empresa para seleção de vendedores, com relatórios automáticos.</li>
+            <li>Gerador de metodologias de vendas B2B e B2C com IA generativa.</li>
+            <li>Agentes SDR no WhatsApp, com reativação de leads.</li>
+            <li>Plataformas de gestão e treinamento comercial, dashboards de receita e BI.</li>
+          </ul>
+        </article>
+
+        <dl class="others__list others__list--pf">
+          <div>
+            <dt data-i18n="o1t">Gestão audiovisual</dt>
+            <dd><span data-i18n="o1d">Sistema sob encomenda para uma produtora de filmes organizar as produções.</span> <span class="stack">Python, TypeScript, Docker</span></dd>
+          </div>
+          <div>
+            <dt data-i18n="o2t">Questionário interativo</dt>
+            <dd><span data-i18n="o2d">Questionário para palestra de aromaterapia que indica o blend de cada participante na hora.</span> <span class="stack">HTML, CSS, JavaScript</span></dd>
+          </div>
+          <div>
+            <dt data-i18n="o3t">Automação para advocacia</dt>
+            <dd><span data-i18n="o3d">Robô que consulta processos pelo número da OAB e envia a planilha pronta por e-mail.</span> <a href="https://github.com/LeonardoBaptista-dev/bot_adv" target="_blank" rel="noopener" data-i18n="code">Código</a> <span class="stack">Python, Selenium</span></dd>
+          </div>
+          <div>
+            <dt data-i18n="o4t">Gestão de clínicas</dt>
+            <dd><span data-i18n="o4d">Naturo Lab: pacientes, área do profissional, área do cliente e chat.</span> <a href="https://github.com/LeonardoBaptista-dev/Naturo_lab" target="_blank" rel="noopener" data-i18n="code">Código</a> <span class="stack">Django, SQL</span></dd>
+          </div>
+          <div>
+            <dt data-i18n="o5t">Ciência de dados</dt>
+            <dd><span data-i18n="o5d">Previsão de vendas com machine learning e análise de cancelamento de cartões.</span> <a href="https://github.com/LeonardoBaptista-dev/Machine-Learning-para-prever-se-uma-compra-ser--efetivada-atrav-s-do-E-Commerce" target="_blank" rel="noopener" data-i18n="code">Código</a> <span class="stack">Python, scikit-learn, Pandas</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Como trabalho -->
+    <section class="section" id="metodo" aria-labelledby="mt-h">
+      <div class="wrap">
+        <h2 id="mt-h" class="h2" data-i18n="mtTitle">Como o projeto anda</h2>
+        <ol class="steps">
+          <li>
+            <span class="steps__n">01</span>
+            <h3 data-i18n="st1t">Entender o negócio</h3>
+            <p data-i18n="st1d">Antes da ferramenta, a conta: quem usa, o que trava hoje e quanto vale resolver.</p>
+          </li>
+          <li>
+            <span class="steps__n">02</span>
+            <h3 data-i18n="st2t">Provar rápido</h3>
+            <p data-i18n="st2d">Um protótipo navegável em poucos dias, para decidir com algo concreto na mão.</p>
+          </li>
+          <li>
+            <span class="steps__n">03</span>
+            <h3 data-i18n="st3t">Construir e publicar</h3>
+            <p data-i18n="st3d">Entregas curtas, código versionado e deploy automático. Você acompanha tudo no ar.</p>
+          </li>
+          <li>
+            <span class="steps__n">04</span>
+            <h3 data-i18n="st4t">Acompanhar e evoluir</h3>
+            <p data-i18n="st4d">Monitoramento, ajustes e novas funções conforme o uso real mostra o caminho.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Quem faz -->
+    <section class="section" id="quem" aria-labelledby="who-h">
+      <div class="wrap who">
+        <figure class="who__photo">
+          <div class="hero__arch">
+            <picture>
+              <source type="image/webp" srcset="assets/img/leonardo-baptista-480.webp">
+              <img src="assets/img/leonardo-baptista-800.png" width="800" height="800" loading="lazy" alt="Retrato de Leonardo Baptista, fundador da LB Tecnologia" data-i18n-attr="alt:photoAlt">
+            </picture>
+          </div>
+        </figure>
+        <div class="who__text">
+          <p class="feature__tag" data-i18n="whoTag">Quem faz</p>
+          <h2 id="who-h" class="h2" data-i18n="whoTitle">Negócio primeiro, código depois</h2>
+          <div class="prose" data-i18n="whoBody">
+            <p>A LB Tecnologia é a empresa de Leonardo Baptista, desenvolvedor de IA e software full stack, Tecnólogo em Análise e Desenvolvimento de Sistemas pelo IFPR.</p>
+            <p>Antes do código foram dez anos à frente da própria empresa. Por isso cada projeto começa pelo que traz resultado: vender mais, gastar menos tempo, entregar com mais segurança.</p>
+          </div>
+          <dl class="facts facts--row">
+            <div><dt data-i18n="w1t">Empresário</dt><dd data-i18n="w1d">10 anos com empresa própria</dd></div>
+            <div><dt data-i18n="w2t">Clientes</dt><dd data-i18n="w2d">Desde 2021</dd></div>
+            <div><dt data-i18n="w3t">IA em produção</dt><dd data-i18n="w3d">Desde 2024</dd></div>
+          </dl>
+          <a class="btn btn--line who__btn" href="https://leonardobaptista-dev.github.io/website/" target="_blank" rel="noopener"><span data-i18n="whoLink">Conheça o Leonardo</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section contact" id="contato" aria-labelledby="ct-h">
+      <div class="wrap">
+        <h2 id="ct-h" class="contact__title" data-i18n="ctTitle">Tem um projeto em mente?</h2>
+        <p class="contact__text" data-i18n="ctText">Conte qual é o problema. A resposta vem com um caminho possível e uma estimativa de prazo, sem compromisso.</p>
+        <a class="contact__mail" href="mailto:leonardobaptista.dev@gmail.com?subject=Projeto%20com%20a%20LB%20Tecnologia"><span>leonardobaptista.dev</span><span>@gmail.com</span></a>
+        <ul class="links">
+          <li><a href="https://www.linkedin.com/in/leonardo-baptista-244653249/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#i-in"/></svg>LinkedIn</a></li>
+          <li><a href="https://github.com/LeonardoBaptista-dev" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#i-gh"/></svg>GitHub</a></li>
+          <li><a href="https://leonardobaptista-dev.github.io/website/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#i-person"/></svg><span data-i18n="personalSite">Site pessoal do fundador</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <p>© <span id="year">2026</span> LB Tecnologia · Curitiba, PR</p>
+      <a href="https://leonardobaptista-dev.github.io/website/" target="_blank" rel="noopener" data-i18n="footPersonal">Leonardo Baptista, fundador</a>
+    </div>
+  </footer>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="monogram" viewBox="0 0 40 40">
+      <rect x="2.5" y="2.5" width="35" height="35" rx="10.5" fill="var(--bg-raise)" stroke="var(--accent)" stroke-width="3"/>
+      <path d="M11.5 12v16h6.5" fill="none" stroke="var(--accent)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M21.5 12v16h4.2a4.2 4.2 0 0 0 0-8.4H21.5M21.5 12h3.3a3.9 3.9 0 0 1 0 7.8" fill="none" stroke="var(--accent)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4.5h5.5V10M19.5 4.5 11 13M10 5.5H6A1.5 1.5 0 0 0 4.5 7v11A1.5 1.5 0 0 0 6 19.5h11a1.5 1.5 0 0 0 1.5-1.5v-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4.5 20c1.2-3.6 4-5.4 7.5-5.4s6.3 1.8 7.5 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 9h18M9 9v10.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8Z" fill="currentColor"/></symbol>
+    <symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="5.5" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="14.5" width="7" height="5.5" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M6.5 9.5v3.5a2 2 0 0 0 2 2H14M17.5 14.5V11a2 2 0 0 0-2-2H10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-iot" viewBox="0 0 24 24"><circle cx="12" cy="15" r="2" fill="currentColor"/><path d="M8.2 11.4a5.4 5.4 0 0 1 7.6 0M5.4 8.6a9.4 9.4 0 0 1 13.2 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M12 17v3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.8" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-site" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.5 5.2 3.5 8.5s-1.1 6.1-3.5 8.5c-2.4-2.4-3.5-5.2-3.5-8.5s1.1-6.1 3.5-8.5Z" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+  </svg>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
